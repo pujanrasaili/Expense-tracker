@@ -1,12 +1,12 @@
-# 💰 Expense Tracker Web App
+# Expense Tracker Web App
 
 A full-stack expense tracker web app built with Python Flask and SQLite.
 Track your daily expenses with a clean, modern interface.
 
-## 👨‍💻 Author
+## Author
 **Pujan Rasaili** | BSc Software Engineering | University of Bedfordshire
 
-## 🚀 Features
+## Features
 - Add and delete expenses instantly
 - Filter expenses by category
 - Track total and monthly spending
@@ -14,19 +14,19 @@ Track your daily expenses with a clean, modern interface.
 - Clean modern UI
 - SQLite database storage
 
-## 🛠️ Technologies Used
+## Technologies Used
 - Python 3.13
 - Flask (Web Framework)
 - SQLite (Database)
 - HTML5 & CSS3
 - Jinja2 (Template Engine)
 
-## 📦 Installation
+## Installation
 ```bash
 pip install -r requirements.txt
 ```
 
-## ▶️ Usage
+## Usage
 ```bash
 python app.py
 ```
